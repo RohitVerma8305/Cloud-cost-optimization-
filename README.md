@@ -13,6 +13,9 @@ Multi-cloud cost analyzer for **Azure**, **AWS**, and **GCP** powered by OpenAI.
 | GCP service account JSON | GCP scanning |
 | OpenAI API key | AI analysis |
 | PostgreSQL instance | Storage |
+! Docker file |
+
+
 
 ## Setup
 
